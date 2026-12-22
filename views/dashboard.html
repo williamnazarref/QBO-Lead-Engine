@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/dashboard.css">
+</head>
+<body>
+<header class="bar">
+  <h1>Dashboard</h1>
+  <div class="who"><span id="who">&nbsp;</span><button id="out" type="button">Sign out</button></div>
+</header>
+<main class="grid">
+  <section class="card wide"><h2 id="hello">Welcome</h2><p>You’re signed in with your access code. Replace this page with your own content in <code>views/dashboard.html</code>.</p></section>
+  <section class="card"><h2>Session</h2><p id="exp" class="mut">Checking…</p></section>
+  <section class="card"><h2>Status</h2><p class="mut">All systems normal.</p></section>
+  <section class="card"><h2>Next steps</h2><p class="mut">Add your widgets, reports, or links here.</p></section>
+</main>
+<script src="/dashboard.js"></script>
+</body>
+</html>
