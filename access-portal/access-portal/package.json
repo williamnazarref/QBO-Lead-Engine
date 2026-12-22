@@ -1,8 +1,0 @@
-{
-  "name": "access-portal",
-  "version": "1.0.0",
-  "description": "Access-code login page with a protected dashboard. No dependencies.",
-  "main": "server.js",
-  "scripts": { "start": "node server.js", "code": "node tools/create-code.js" },
-  "engines": { "node": ">=18" }
-}
